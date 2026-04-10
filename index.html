@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolha seu Formulário</title>
+    <style>
+        /* Estilo Geral - Remove o Scroll */
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            width: 100%;
+            overflow: hidden; /* Força o desaparecimento da barra de rolagem */
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f7f6; /* Cor sólida para evitar bugs de fundo no Google Sites */
+        }
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Cartão Principal */
+        .container {
+            text-align: center;
+            background: white;
+            padding: 30px 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            max-width: 350px;
+            width: 85%;
+        }
+
+        h1 {
+            color: #2d3748;
+            margin-bottom: 8px;
+            font-size: 1.5rem;
+        }
+
+        p {
+            color: #718096;
+            margin-bottom: 25px;
+            font-size: 0.95rem;
+            line-height: 1.4;
+        }
+
+        /* Botões */
+        .btn {
+            display: block;
+            text-decoration: none;
+            padding: 16px;
+            margin: 12px 0;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            filter: brightness(1.05);
+        }
+
+        /* Cores dos Botões */
+        .btn-primario {
+            background-color: #4A90E2;
+            color: white;
+        }
+
+        .btn-secundario {
+            background-color: #50C878;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Bem-vindo!</h1>
+        <p>Escolha o formulário que deseja acessar:</p>
+
+        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=oq7VLStHCki2AJUj0NUnBgRputBT_wZKgcKuU0mIz3xUQzBOS0lPSjhPODlRVDNBSUc3UFhEN0VOOS4u" target="_blank" class="btn btn-primario">🚛 Ação Frota</a>
+        
+        <a href="https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=oq7VLStHCki2AJUj0NUnBgRputBT_wZKgcKuU0mIz3xUMFpQSTBDT0JMSkJFNTA5UVAwN1JER1BRTC4u" target="_blank" class="btn btn-secundario">🛍️ Ação Varejo</a>
+    </div>
+
+</body>
+</html>
